@@ -1,0 +1,13 @@
+# EyeROV Human Activity Classification (Standing vs Walking)
+# Recommended: Python 3.10–3.12 (Colab works out of the box)
+# CPU-only PyTorch install:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+torch>=2.2.0
+torchvision>=0.17.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+requests>=2.31.0

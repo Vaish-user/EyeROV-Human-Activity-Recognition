@@ -1,0 +1,27 @@
+{
+  "input": "results_exp2\\synthetic_transition_test.mp4",
+  "output": "results_exp2\\demo_roi_annotated.mp4",
+  "weights": "models_exp2\\best.pt",
+  "detector": "models\\detector\\object_detection_nanodet_2022nov.onnx",
+  "frames_total": 300,
+  "frames_person_detected": 300,
+  "detection_rate_pct": 100.0,
+  "processing_seconds": 12.21,
+  "full_pipeline_fps": 24.57,
+  "avg_detector_ms": 17.66,
+  "avg_classifier_ms": 20.42,
+  "smooth_window": 12,
+  "raw_counts": {
+    "standing": 126,
+    "walking": 174
+  },
+  "smooth_counts": {
+    "standing": 126,
+    "walking": 174
+  },
+  "raw_flips": 6,
+  "smooth_flips": 6,
+  "flip_reduction_pct": 0.0,
+  "theoretical_majority_delay_frames": 7,
+  "theoretical_majority_delay_sec": 0.28
+}

@@ -1,0 +1,235 @@
+{
+  "exp2_phase1_val": {
+    "weights": "models_exp2\\phase1_best.pt",
+    "epoch": 8,
+    "phase": 1,
+    "samples": 70,
+    "loss": 0.5028,
+    "accuracy": 0.8,
+    "precision_macro": 0.8039,
+    "recall_macro": 0.8,
+    "f1_macro": 0.7994,
+    "per_class": {
+      "standing": {
+        "precision": 0.7692,
+        "recall": 0.8571,
+        "f1": 0.8108,
+        "support": 35
+      },
+      "walking": {
+        "precision": 0.8387,
+        "recall": 0.7429,
+        "f1": 0.7879,
+        "support": 35
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        5
+      ],
+      [
+        9,
+        26
+      ]
+    ],
+    "class_names": [
+      "standing",
+      "walking"
+    ]
+  },
+  "exp2_phase2_val": {
+    "weights": "models_exp2\\phase2_best.pt",
+    "epoch": 12,
+    "phase": 2,
+    "samples": 70,
+    "loss": 0.4542,
+    "accuracy": 0.8143,
+    "precision_macro": 0.8166,
+    "recall_macro": 0.8142,
+    "f1_macro": 0.8139,
+    "per_class": {
+      "standing": {
+        "precision": 0.7895,
+        "recall": 0.8571,
+        "f1": 0.8219,
+        "support": 35
+      },
+      "walking": {
+        "precision": 0.8438,
+        "recall": 0.7714,
+        "f1": 0.806,
+        "support": 35
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        5
+      ],
+      [
+        8,
+        27
+      ]
+    ],
+    "class_names": [
+      "standing",
+      "walking"
+    ]
+  },
+  "exp2_best_test": {
+    "weights": "models_exp2\\best.pt",
+    "epoch": 12,
+    "phase": 2,
+    "samples": 70,
+    "loss": 0.5607,
+    "accuracy": 0.6857,
+    "precision_macro": 0.6882,
+    "recall_macro": 0.6858,
+    "f1_macro": 0.6847,
+    "per_class": {
+      "standing": {
+        "precision": 0.7097,
+        "recall": 0.6286,
+        "f1": 0.6667,
+        "support": 35
+      },
+      "walking": {
+        "precision": 0.6667,
+        "recall": 0.7429,
+        "f1": 0.7027,
+        "support": 35
+      }
+    },
+    "confusion_matrix": [
+      [
+        22,
+        13
+      ],
+      [
+        9,
+        26
+      ]
+    ],
+    "class_names": [
+      "standing",
+      "walking"
+    ]
+  },
+  "exp2_val_saved_errors": [
+    {
+      "path": "data_polar\\val\\standing\\polar_val_standing_013_p1_23439.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.9296,
+      "saved_path": "results_exp2\\errors_val\\err_01_polar_val_standing_013_p1_23439.jpg"
+    },
+    {
+      "path": "data_polar\\val\\walking\\polar_val_walking_005_p1_05946.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.7829,
+      "saved_path": "results_exp2\\errors_val\\err_02_polar_val_walking_005_p1_05946.jpg"
+    },
+    {
+      "path": "data_polar\\val\\standing\\polar_val_standing_000_p1_26390.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.7528,
+      "saved_path": "results_exp2\\errors_val\\err_03_polar_val_standing_000_p1_26390.jpg"
+    },
+    {
+      "path": "data_polar\\val\\walking\\polar_val_walking_024_p1_10763.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.7184,
+      "saved_path": "results_exp2\\errors_val\\err_04_polar_val_walking_024_p1_10763.jpg"
+    },
+    {
+      "path": "data_polar\\val\\walking\\polar_val_walking_009_p1_06449.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.7125,
+      "saved_path": "results_exp2\\errors_val\\err_05_polar_val_walking_009_p1_06449.jpg"
+    },
+    {
+      "path": "data_polar\\val\\standing\\polar_val_standing_016_p1_04558.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.6314,
+      "saved_path": "results_exp2\\errors_val\\err_06_polar_val_standing_016_p1_04558.jpg"
+    },
+    {
+      "path": "data_polar\\val\\walking\\polar_val_walking_029_p1_01188.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.5802,
+      "saved_path": "results_exp2\\errors_val\\err_07_polar_val_walking_029_p1_01188.jpg"
+    },
+    {
+      "path": "data_polar\\val\\walking\\polar_val_walking_016_p1_00541.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.576,
+      "saved_path": "results_exp2\\errors_val\\err_08_polar_val_walking_016_p1_00541.jpg"
+    }
+  ],
+  "exp2_test_saved_errors": [
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_001_p1_05621.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.9269,
+      "saved_path": "results_exp2\\errors_test\\err_01_polar_test_standing_001_p1_05621.jpg"
+    },
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_020_p1_13805.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.8501,
+      "saved_path": "results_exp2\\errors_test\\err_02_polar_test_standing_020_p1_13805.jpg"
+    },
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_002_p1_01563.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.8253,
+      "saved_path": "results_exp2\\errors_test\\err_03_polar_test_standing_002_p1_01563.jpg"
+    },
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_013_p1_05316.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.7802,
+      "saved_path": "results_exp2\\errors_test\\err_04_polar_test_standing_013_p1_05316.jpg"
+    },
+    {
+      "path": "data_polar\\test\\walking\\polar_test_walking_019_p1_15176.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.7695,
+      "saved_path": "results_exp2\\errors_test\\err_05_polar_test_walking_019_p1_15176.jpg"
+    },
+    {
+      "path": "data_polar\\test\\walking\\polar_test_walking_017_p1_03121.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "conf": 0.7612,
+      "saved_path": "results_exp2\\errors_test\\err_06_polar_test_walking_017_p1_03121.jpg"
+    },
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_033_p1_09163.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.7107,
+      "saved_path": "results_exp2\\errors_test\\err_07_polar_test_standing_033_p1_09163.jpg"
+    },
+    {
+      "path": "data_polar\\test\\standing\\polar_test_standing_019_p1_24059.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "conf": 0.7032,
+      "saved_path": "results_exp2\\errors_test\\err_08_polar_test_standing_019_p1_24059.jpg"
+    }
+  ]
+}

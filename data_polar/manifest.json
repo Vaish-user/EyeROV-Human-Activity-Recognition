@@ -1,0 +1,75 @@
+{
+  "dataset": "POLAR: Posture-Level Action Recognition Dataset",
+  "authors": "Wentao Ma & Shuang Liang (Tongji University, 2021)",
+  "doi": "10.17632/hvnsh7rwz7.1",
+  "license": "CC BY 4.0 (verified on https://data.mendeley.com/datasets/hvnsh7rwz7/1)",
+  "seed": 42,
+  "preprocessing": "Symmetric square letterboxing (pad color RGB 114,114,114) preserving aspect ratio",
+  "filters": {
+    "min_height": 200,
+    "min_width": 65,
+    "aspect_h_over_w": [
+      2.05,
+      3.8
+    ],
+    "min_laplacian_var": 50.0
+  },
+  "splits": {
+    "train": {
+      "standing": {
+        "count": 130,
+        "available_in_zip": 2740,
+        "rejected": {
+          "too_small": 32,
+          "bad_aspect": 81,
+          "bad_exposure": 1
+        }
+      },
+      "walking": {
+        "count": 130,
+        "available_in_zip": 2002,
+        "rejected": {
+          "too_small": 44,
+          "bad_aspect": 29,
+          "bad_exposure": 2
+        }
+      }
+    },
+    "val": {
+      "standing": {
+        "count": 35,
+        "available_in_zip": 980,
+        "rejected": {
+          "bad_aspect": 27,
+          "too_small": 7
+        }
+      },
+      "walking": {
+        "count": 35,
+        "available_in_zip": 654,
+        "rejected": {
+          "bad_aspect": 5,
+          "too_small": 12
+        }
+      }
+    },
+    "test": {
+      "standing": {
+        "count": 35,
+        "available_in_zip": 936,
+        "rejected": {
+          "too_small": 7,
+          "bad_aspect": 13
+        }
+      },
+      "walking": {
+        "count": 35,
+        "available_in_zip": 641,
+        "rejected": {
+          "too_small": 19,
+          "bad_aspect": 7
+        }
+      }
+    }
+  }
+}

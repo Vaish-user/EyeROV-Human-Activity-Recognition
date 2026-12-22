@@ -1,0 +1,22 @@
+{
+  "note": "Manually verified from timestamped contact sheets and zoomed transition sheets BEFORE tuning or evaluating the temporal pipeline.",
+  "real_video.mp4": {
+    "fps": 29.744,
+    "decoded_frames": 158,
+    "intervals": [
+      {"start": 0, "end": 5, "label": "no_person", "reason": "Empty doorway before full entry"},
+      {"start": 6, "end": 157, "label": "walking", "reason": "Walks continuously out of doorway toward camera (upper-body close-up from ~f=75+)"}
+    ]
+  },
+  "real_video_2.mp4": {
+    "fps": 29.626,
+    "decoded_frames": 909,
+    "intervals": [
+      {"start": 0, "end": 154, "label": "walking", "reason": "Walks away toward doorway (includes brief pivot around f=90-105)"},
+      {"start": 155, "end": 205, "label": "no_person", "reason": "Occluded / inside doorway"},
+      {"start": 206, "end": 309, "label": "walking", "reason": "Walks out of doorway toward center foreground"},
+      {"start": 310, "end": 694, "label": "standing", "reason": "Full-body stationary standing facing camera/side; minor arm/head shifts only"},
+      {"start": 695, "end": 908, "label": "walking", "reason": "Steps left, turns right, and walks forward toward camera"}
+    ]
+  }
+}

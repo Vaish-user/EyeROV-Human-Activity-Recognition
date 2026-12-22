@@ -1,0 +1,16 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Do NOT redistribute Mixkit videos or extracted frames publicly
+# (see data/SOURCES.md for Mixkit Restricted License & Envato AUP details)
+data/raw_videos/
+data/demo_videos/
+data/train/
+data/val/
+
+# Generated model artifacts (optional to track if using compliant data)
+models/*.pt
+results/demo_walking_unseen.mp4

@@ -1,0 +1,221 @@
+{
+  "params": {
+    "w_motion": 0.55,
+    "low_thresh": 0.3,
+    "high_thresh": 1.0,
+    "ema_alpha": 0.2,
+    "smooth_window": 15,
+    "tag": "sensitivity_w055"
+  },
+  "videos": {
+    "real_video.mp4": {
+      "original": {
+        "frames_total": 158,
+        "frames_detected": 119,
+        "detection_rate_pct": 75.32,
+        "labeled_frames_total": 152,
+        "labeled_frames_detected": 119,
+        "accuracy_on_detected": 0.3445,
+        "accuracy_all_labeled": 0.2697,
+        "raw_accuracy_on_detected": 0.3782,
+        "macro_f1_on_detected": 0.2562,
+        "per_class": {
+          "standing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_detected": 0
+          },
+          "walking": {
+            "precision": 1.0,
+            "recall": 0.3445,
+            "f1": 0.5125,
+            "support_detected": 119
+          }
+        },
+        "confusion_matrix": {
+          "standing": {
+            "standing": 0,
+            "walking": 0
+          },
+          "walking": {
+            "standing": 78,
+            "walking": 41
+          }
+        },
+        "raw_switches": 29,
+        "smooth_switches": 3,
+        "cpu_fps": 29.95,
+        "avg_det_ms": 16.96,
+        "avg_flow_ms": 0.0,
+        "avg_cls_ms": 17.57,
+        "processing_sec": 5.28
+      },
+      "temporal": {
+        "frames_total": 158,
+        "frames_detected": 119,
+        "detection_rate_pct": 75.32,
+        "labeled_frames_total": 152,
+        "labeled_frames_detected": 119,
+        "accuracy_on_detected": 0.9832,
+        "accuracy_all_labeled": 0.7697,
+        "raw_accuracy_on_detected": 0.958,
+        "macro_f1_on_detected": 0.4958,
+        "per_class": {
+          "standing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support_detected": 0
+          },
+          "walking": {
+            "precision": 1.0,
+            "recall": 0.9832,
+            "f1": 0.9915,
+            "support_detected": 119
+          }
+        },
+        "confusion_matrix": {
+          "standing": {
+            "standing": 0,
+            "walking": 0
+          },
+          "walking": {
+            "standing": 2,
+            "walking": 117
+          }
+        },
+        "raw_switches": 6,
+        "smooth_switches": 1,
+        "cpu_fps": 19.94,
+        "avg_det_ms": 19.33,
+        "avg_flow_ms": 12.57,
+        "avg_cls_ms": 19.82,
+        "processing_sec": 7.93
+      },
+      "motion_distribution": {
+        "walking": {
+          "n": 119,
+          "lower_flow_pct_median": 0.76,
+          "lower_flow_pct_p25_p75": [
+            0.517,
+            1.124
+          ],
+          "full_flow_pct_median": 0.809,
+          "bg_flow_px_median": 0.007,
+          "bbox_shift_pct_median": 1.018
+        }
+      }
+    },
+    "real_video_2.mp4": {
+      "original": {
+        "frames_total": 909,
+        "frames_detected": 851,
+        "detection_rate_pct": 93.62,
+        "labeled_frames_total": 858,
+        "labeled_frames_detected": 849,
+        "accuracy_on_detected": 0.5536,
+        "accuracy_all_labeled": 0.5478,
+        "raw_accuracy_on_detected": 0.5206,
+        "macro_f1_on_detected": 0.5042,
+        "per_class": {
+          "standing": {
+            "precision": 0.5153,
+            "recall": 0.2623,
+            "f1": 0.3477,
+            "support_detected": 385
+          },
+          "walking": {
+            "precision": 0.5651,
+            "recall": 0.7953,
+            "f1": 0.6607,
+            "support_detected": 464
+          }
+        },
+        "confusion_matrix": {
+          "standing": {
+            "standing": 101,
+            "walking": 284
+          },
+          "walking": {
+            "standing": 95,
+            "walking": 369
+          }
+        },
+        "raw_switches": 132,
+        "smooth_switches": 20,
+        "cpu_fps": 23.56,
+        "avg_det_ms": 20.35,
+        "avg_flow_ms": 0.0,
+        "avg_cls_ms": 19.55,
+        "processing_sec": 38.58
+      },
+      "temporal": {
+        "frames_total": 909,
+        "frames_detected": 851,
+        "detection_rate_pct": 93.62,
+        "labeled_frames_total": 858,
+        "labeled_frames_detected": 849,
+        "accuracy_on_detected": 0.7939,
+        "accuracy_all_labeled": 0.7855,
+        "raw_accuracy_on_detected": 0.7845,
+        "macro_f1_on_detected": 0.7934,
+        "per_class": {
+          "standing": {
+            "precision": 0.7465,
+            "recall": 0.826,
+            "f1": 0.7842,
+            "support_detected": 385
+          },
+          "walking": {
+            "precision": 0.8416,
+            "recall": 0.7672,
+            "f1": 0.8027,
+            "support_detected": 464
+          }
+        },
+        "confusion_matrix": {
+          "standing": {
+            "standing": 318,
+            "walking": 67
+          },
+          "walking": {
+            "standing": 108,
+            "walking": 356
+          }
+        },
+        "raw_switches": 53,
+        "smooth_switches": 21,
+        "cpu_fps": 17.18,
+        "avg_det_ms": 19.12,
+        "avg_flow_ms": 17.51,
+        "avg_cls_ms": 19.53,
+        "processing_sec": 52.91
+      },
+      "motion_distribution": {
+        "standing": {
+          "n": 385,
+          "lower_flow_pct_median": 0.168,
+          "lower_flow_pct_p25_p75": [
+            0.056,
+            0.352
+          ],
+          "full_flow_pct_median": 0.214,
+          "bg_flow_px_median": 0.001,
+          "bbox_shift_pct_median": 0.255
+        },
+        "walking": {
+          "n": 464,
+          "lower_flow_pct_median": 0.595,
+          "lower_flow_pct_p25_p75": [
+            0.39,
+            0.819
+          ],
+          "full_flow_pct_median": 0.675,
+          "bg_flow_px_median": 0.001,
+          "bbox_shift_pct_median": 0.598
+        }
+      }
+    }
+  }
+}

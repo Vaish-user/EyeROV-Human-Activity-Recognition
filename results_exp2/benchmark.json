@@ -1,0 +1,39 @@
+{
+  "smoke_test": {
+    "video": "results_exp2\\synthetic_transition_test.mp4",
+    "frames": 300,
+    "fps": 25.0,
+    "transitions": [
+      100,
+      200
+    ],
+    "note": "Synthetic test sequence built ONLY from CC-BY-4.0 POLAR held-out test/ images (not a real single-take motion video)."
+  },
+  "benchmark": {
+    "classifier_weights": "models_exp2/best.pt",
+    "classifier_size_mb": 8.71,
+    "classifier_params": 2226434,
+    "detector_weights": "models/detector/object_detection_nanodet_2022nov.onnx",
+    "detector_size_mb": 3.62,
+    "detector_license": "Apache License 2.0",
+    "total_deployment_size_mb": 12.33,
+    "timed_runs": 50,
+    "sample_detection_rate": "50/50",
+    "detector_ms_mean": 61.62,
+    "detector_ms_p95": 73.57,
+    "classifier_plus_crop_ms_mean": 66.76,
+    "classifier_plus_crop_ms_p95": 88.37,
+    "full_pipeline_ms_mean": 128.38,
+    "full_pipeline_ms_p95": 155.47,
+    "full_pipeline_fps": 7.79,
+    "hardware": {
+      "os": "Windows 11",
+      "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+      "logical_cores": 12,
+      "python": "3.14.3",
+      "torch": "2.13.0+cpu",
+      "torch_threads": 8,
+      "opencv": "5.1.0"
+    }
+  }
+}

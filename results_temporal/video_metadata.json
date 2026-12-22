@@ -1,0 +1,24 @@
+{
+  "real_video.mp4": {
+    "file": "real_video.mp4",
+    "width": 478,
+    "height": 850,
+    "fps": 29.744,
+    "header_frames": 158,
+    "decoded_frames": 158,
+    "duration_sec": 5.31,
+    "sample_step_frames": 15,
+    "sheet": "results_temporal\\gt_sheet_real_video.png"
+  },
+  "real_video_2.mp4": {
+    "file": "real_video_2.mp4",
+    "width": 478,
+    "height": 850,
+    "fps": 29.626,
+    "header_frames": 909,
+    "decoded_frames": 909,
+    "duration_sec": 30.68,
+    "sample_step_frames": 19,
+    "sheet": "results_temporal\\gt_sheet_real_video_2.png"
+  }
+}
